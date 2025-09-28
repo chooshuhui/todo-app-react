@@ -52,3 +52,7 @@ export default tseslint.config({
   },
 })
 ```
+
+## To run this project
+Run the following command
+```npm run dev```
